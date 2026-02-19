@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NexusStore</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    body { margin: 0; background: #1A1A2E; }
+  </style>
+</head>
+<body>
+  <div class="splash" id="splash" role="status" aria-label="Loading NexusStore">
+    <svg class="splash__logo" width="96" height="96" viewBox="0 0 72 72" fill="none" aria-hidden="true">
+      <rect width="72" height="72" rx="18" fill="#6C63FF"/>
+      <path d="M20 52L28 28L36 44L44 20L52 52" stroke="white" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <p class="splash__title">Nexus<span>Store</span></p>
+    <p class="splash__subtitle">Your next favourite tech shop</p>
+    <div class="splash__bar-track">
+      <div class="splash__bar-fill" id="splash-bar"></div>
+    </div>
+  </div>
+  <script>
+    setTimeout(function () {
+      var splash = document.getElementById('splash');
+      splash.classList.add('fade-out');
+      setTimeout(function () { window.location.href = 'index.html'; }, 520);
+    }, 2200);
+  </script>
+</body>
+</html>

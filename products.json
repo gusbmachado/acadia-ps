@@ -1,0 +1,66 @@
+[
+  {
+    "id": "wireless-headphones",
+    "title": "Wireless Headphones",
+    "description": "Premium noise-cancelling headphones with 30-hour battery life and crystal-clear sound.",
+    "price": 79.99,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&q=80",
+    "featured": true
+  },
+  {
+    "id": "smart-watch",
+    "title": "Smart Watch",
+    "description": "Track fitness, receive notifications, and monitor your health with this sleek smart watch.",
+    "price": 149.99,
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&q=80",
+    "featured": true
+  },
+  {
+    "id": "portable-speaker",
+    "title": "Portable Speaker",
+    "description": "Waterproof Bluetooth speaker with 360° sound and 12-hour playtime. Perfect for outdoors.",
+    "price": 49.99,
+    "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=600&q=80",
+    "featured": true
+  },
+  {
+    "id": "usb-c-hub",
+    "title": "USB-C Hub",
+    "description": "7-in-1 USB-C hub with HDMI, USB 3.0, SD card reader and 100 W power delivery.",
+    "price": 34.99,
+    "image": "https://images.unsplash.com/photo-1625842268584-8f3296236761?w=600&q=80",
+    "featured": false
+  },
+  {
+    "id": "mechanical-keyboard",
+    "title": "Mechanical Keyboard",
+    "description": "Compact 75 % mechanical keyboard with hot-swappable switches and RGB back-lighting.",
+    "price": 89.99,
+    "image": "https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?w=600&q=80",
+    "featured": false
+  },
+  {
+    "id": "webcam-hd",
+    "title": "Webcam HD",
+    "description": "1080 p streaming webcam with auto-focus, built-in mic and adjustable ring light.",
+    "price": 59.99,
+    "image": "https://images.unsplash.com/photo-1596236100223-f3c656de3038?w=600&q=80",
+    "featured": false
+  },
+  {
+    "id": "laptop-stand",
+    "title": "Laptop Stand",
+    "description": "Ergonomic aluminium laptop stand with adjustable height and ventilated design.",
+    "price": 29.99,
+    "image": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?w=600&q=80",
+    "featured": false
+  },
+  {
+    "id": "wireless-mouse",
+    "title": "Wireless Mouse",
+    "description": "Silent-click wireless mouse with ergonomic shape and 18-month battery life.",
+    "price": 24.99,
+    "image": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?w=600&q=80",
+    "featured": false
+  }
+]

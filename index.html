@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nexus Store — Products</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="splash" id="splash" role="status" aria-label="Loading">
+    <svg class="splash__logo" width="72" height="72" viewBox="0 0 72 72" fill="none" aria-hidden="true">
+      <rect width="72" height="72" rx="18" fill="#6C63FF"/>
+      <path d="M20 52L28 28L36 44L44 20L52 52" stroke="white" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <p class="splash__title">Nexus<span>Store</span></p>
+    <p class="splash__subtitle">Your next favourite tech shop</p>
+    <div class="splash__bar-track"><div class="splash__bar-fill"></div></div>
+  </div>
+
+  <header class="site-header" role="banner">
+    <div class="container">
+      <a href="index.html" class="logo" aria-label="NexusStore — Home">
+        <svg class="logo__icon" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <rect width="36" height="36" rx="9" fill="#6C63FF"/>
+          <path d="M10 26L14 14L18 22L22 10L26 26" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="logo__text">Nexus<span>Store</span></span>
+      </a>
+      <a href="cart.html" class="btn-cart-icon" id="header-cart-btn" aria-label="View cart">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+          <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+        </svg>
+        <span class="cart-badge" id="cart-badge" aria-live="polite">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-title-section">
+      <h1>Our Products</h1>
+      <p>Discover our curated selection of premium tech gear.</p>
+    </section>
+
+    <div class="container">
+      <!-- Controls -->
+      <div class="controls">
+        <div class="search-wrapper">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+          <input
+            type="search"
+            id="search-input"
+            class="search-input"
+            placeholder="Search products…"
+            aria-label="Search products"
+            autocomplete="off"
+          />
+        </div>
+        <button id="add-product-btn" class="btn btn-add-product">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          Add Sample Product
+        </button>
+      </div>
+
+      <p class="search-count" id="search-count" aria-live="polite" aria-atomic="true"></p>
+
+      <div class="product-grid" id="product-grid" role="list"></div>
+
+      <div class="empty-state hidden" id="empty-state" role="status" aria-live="polite">
+        <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+        </svg>
+        <p>No products found for "<span id="empty-query"></span>"</p>
+      </div>
+
+    </div>
+  </main>
+
+  <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="false"></div>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 <strong>NexusStore</strong>. Built with HTML, CSS &amp; vanilla JavaScript.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
